@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <title>Logo Kedai Rasa Senja</title>
+  <defs>
+    <linearGradient id="matahari" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7C548"/>
+      <stop offset="1" stop-color="#E8743B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Latar lingkaran -->
+  <circle cx="100" cy="100" r="100" fill="#3B2C24"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#F3E3CC" stroke-width="2"
+          stroke-dasharray="3 7" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Sinar matahari senja -->
+  <g stroke="#F7C548" stroke-width="6" stroke-linecap="round">
+    <line x1="100" y1="60" x2="100" y2="46"/>
+    <line x1="127" y1="67" x2="134" y2="55"/>
+    <line x1="73" y1="67" x2="66" y2="55"/>
+    <line x1="147" y1="87" x2="159" y2="80"/>
+    <line x1="53" y1="87" x2="41" y2="80"/>
+  </g>
+
+  <!-- Matahari setengah lingkaran -->
+  <path d="M54 114 A46 46 0 0 1 146 114 Z" fill="url(#matahari)"/>
+
+  <!-- Mangkuk -->
+  <path d="M40 116 H160 C158 144 132 160 100 160 C68 160 42 144 40 116 Z" fill="#D9643A"/>
+  <path d="M52 132 H148" stroke="#F3E3CC" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M82 159 H118 L113 170 H87 Z" fill="#B84E2A"/>
+  <rect x="34" y="108" width="132" height="10" rx="5" fill="#F3E3CC"/>
+</svg>
